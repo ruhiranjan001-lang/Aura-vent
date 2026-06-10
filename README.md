@@ -1,11 +1,23 @@
-# Sample Snack app
+# 🌙 Aura-vent
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+A private, empathetic digital sanctuary designed for students navigating academic pressure, emotional stress, and career choices. Built using React Native and Expo.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+▶️ **Live Link:** [Test the application on Expo Snack](https://expo.dev)
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+---
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## ✨ Core Features
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+*   **🧩 Vent Freely Canvas:** An anonymous expression canvas equipped with contextual prompt tags (e.g., *"I don't know what to do after 12th..."*) to help students break blank-page anxiety.
+*   **🔒 Private Journaling:** A secure, client-side diary utilizing a segmented tab layout ("Write" vs "Entries") with a live character-limit counter. Logs remain strictly private on the local device.
+*   **☎️ Crisis Support & Coping:** Access to immediate grounding techniques and direct single-tap dialing integration linking users to India's confidential **iCALL Psychosocial Helpline**.
+*   **🎓 Get Guidance Hub:** A beautifully structured dashboard categorizing post-12th-grade educational and alternative skill-based pathways (Science, Commerce, Arts/Humanities).
+
+---
+
+## 🛠️ Tech Stack & Design Architecture
+
+*   **Framework:** React Native (Expo Workflow)
+*   **UI Layouts:** Responsive Grid Alignment & Flexbox Styling
+*   **Styling:** Deep Dark-Theme Contextual Interface & Linear Gradient Frameworks
+*   
